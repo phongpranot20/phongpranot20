@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I'm [Phongpranot Boonmak]
+# Hello, I'm  Phongpranot Boonmak
 
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/phongpranot20)
